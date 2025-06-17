@@ -1,0 +1,102 @@
+:root {
+  --iq-bg-dark-bg: #00c292;
+  --iq-bg-light-color: #f9fdfb;
+  --iq-bg-dark-color: #1f1f1f;
+
+  --iq-primary: #00c292;
+  --iq-primary-light: #7ef0c3;
+  --iq-primary-dark: #00a17f;
+
+  --iq-secondary: #009dff;
+  --iq-secondary-light: #3fbaff;
+  --iq-secondary-dark: #0072bb;
+
+  --iq-success: #27b345;
+  --iq-success-light: #45ce62;
+  --iq-success-dark: #1a8d33;
+
+  --iq-warning: #f4b72a;
+  --iq-warning-light: #ffd369;
+  --iq-warning-dark: #f59e00;
+
+  --iq-danger: #f14336;
+  --iq-danger-light: #fd6256;
+  --iq-danger-dark: #c0392b;
+
+  --iq-info: #3fbaff;
+  --iq-info-light: #6ce6f4;
+  --iq-info-dark: #2596be;
+
+  --iq-dark: #1a1a1a;
+  --iq-light: #f3f3f3;
+  --iq-white: #ffffff;
+  --iq-black: #000000;
+
+  --iq-cyan: #00e0a1;
+  --iq-cobalt-blue: #009dff;
+  --iq-spring-green: #00c292;
+  --iq-amber: #f4b72a;
+  --iq-pink: #fd6c9e;
+
+  --fab-bg: #16a578;
+  --fab-bg-hover: #f1f5f9;
+  --fab-action-danger: #f14336;
+  --fab-action-warning: #f4b72a;
+  --fab-action-primary: #00c292;
+  --fab-action-violet: #3fbaff;
+  --fab-menu-bg: #ffffff;
+  --fab-menu-hover: #f3f3f3;
+  --fab-palette-border: #e0e0e0;
+  --fab-palette-dot-size: 30px;
+  --fab-menu-radius: 18px;
+
+  --iq-sidebar-link: #4a4a4a;
+  --iq-sidebar-link-light: #777D74;
+  --iq-sidebar-heading-dark: rgba(255,255,255,0.4);
+  --iq-sidebar-heading-light: #374948;
+  --iq-sidebar-hover-dark: #0f1317;
+  --iq-sidebar-hover-light: #e0f7f3;
+  --iq-sidebar-active-light: #00c292;
+  --iq-sidebar-active-dark: #00e0a1;
+
+  --iq-footer-bg: #ffffff;
+  --iq-footer-color: #1f1f1f;
+  --iq-border-color: #e5e7eb;
+}
+
+[data-theme="dark"] {
+  --iq-bg-dark-bg: #121212;
+  --iq-bg-light-color: #1e1e1e;
+  --iq-bg-dark-color: #1f1f1f;
+
+  --iq-primary: #00e0a1;
+  --iq-primary-light: #23f4bc;
+  --iq-primary-dark: #00b785;
+
+  --iq-secondary: #3fbaff;
+  --iq-secondary-light: #6ce6f4;
+  --iq-secondary-dark: #2e8cd6;
+
+  --iq-success: #27b345;
+  --iq-warning: #f4b72a;
+  --iq-danger: #f14336;
+  --iq-info: #3fbaff;
+
+  --iq-dark: #121212;
+  --iq-light: #1e1e1e;
+  --iq-white: #f5f5f5;
+  --iq-black: #000000;
+
+  --fab-bg: #1e1e1e;
+  --fab-bg-hover: #2a2a2a;
+  --fab-menu-bg: #1e1e1e;
+  --fab-menu-hover: #29294b;
+
+  --iq-footer-bg: #1e1e1e;
+  --iq-footer-color: #f5f5f5;
+  --iq-border-color: #2d2d2d;
+
+  --iq-sidebar-link: #9ca3af;
+  --iq-sidebar-hover-dark: #262626;
+  --iq-sidebar-active-dark: #00e0a1;
+}
