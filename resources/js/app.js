@@ -22,6 +22,7 @@ import BootstrapVue3 from 'bootstrap-vue-3'
 import Multiselect from '@vueform/multiselect'
 import '@vueform/multiselect/themes/default.css'
 
+
 const i18n = createI18n({
     legacy: false, 
     locale: 'es',
@@ -39,6 +40,7 @@ app.use(router)
 app.use(i18n)
 app.component('VueDatePicker', VueDatePicker)
 app.component('Multiselect', Multiselect)
+
 
 app.use(Toast, {
   position: POSITION.TOP_RIGHT,

@@ -1,12 +1,9 @@
 <template>
   <b-navbar class="topbar shadow-sm sticky-top bg-white py-0 px-2 px-md-4" style="height: 64px;">
-    <!-- LOGO -->
-    <!-- <div class="d-flex align-items-center me-3">
-      <img src="../../../assets/images/logo.png" alt="Logo" class="topbar-logo d-none d-lg-block" height="38" />
 
-    </div> -->
-
-    <!-- Barra de búsqueda de rutas favoritas -->
+      <div v-if="showLogo" class="d-flex align-items-center me-3">
+      <img :src="logo" alt="Logo" class="topbar-logo d-none d-lg-block" height="38" />
+    </div>
     <div class="flex-grow-1 d-flex align-items-center position-relative">
       <b-form-input
         v-model="search"
@@ -106,7 +103,9 @@ export default {
     user: { type: Object, default: () => ({ name: 'Usuario', avatar: '/avatar.jpg', role: 'Rol' }) },
     selectedLang: { type: Object, default: () => ({ title: 'Español', image: '', value: 'es' }) },
     langsOptions: { type: Array, default: () => [] },
-    cartCount: { type: Number, default: 0 }
+    cartCount: { type: Number, default: 0 },
+    showLogo: { type: Boolean, default: false }, 
+    logo: { type: String, default: '../../../assets/images/logoZ2.png' }  
   },
   data() {
     return {

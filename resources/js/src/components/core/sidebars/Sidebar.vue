@@ -138,4 +138,5 @@ export default {
 .custom-sidebar {
   flex: 1 1 0%;
 }
+
 </style>

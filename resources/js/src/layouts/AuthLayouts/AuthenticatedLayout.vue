@@ -2,21 +2,23 @@
   <component :is="layoutComponent" @menuTypeChange="updateLayout" />
 </template>
 
-
 <script setup>
-import { ref, watchEffect } from 'vue'
+import { shallowRef } from 'vue'
 import VerticleLayout from '@/layouts/VerticleLayout.vue'
-import HorizantalLayout from '@/layouts/HorizantalLayout.vue'
+import HorizontalLayout from '@/layouts/HorizantalLayout.vue'
 
-const layoutType = ref(localStorage.getItem('layoutType') || 'vertical')
+const layoutComponent = shallowRef(null)
 
-const layoutComponent = ref(
-  layoutType.value === 'horizontal' ? HorizantalLayout : VerticleLayout
-)
+const layoutType = localStorage.getItem('layoutType') || 'vertical'
+
+if (layoutType === 'horizontal') {
+  layoutComponent.value = HorizontalLayout
+} else {
+  layoutComponent.value = VerticleLayout
+}
 
 function updateLayout(type) {
   localStorage.setItem('layoutType', type)
-  layoutType.value = type
-  layoutComponent.value = type === 'horizontal' ? HorizantalLayout : VerticleLayout
+  layoutComponent.value = type === 'horizontal' ? HorizontalLayout : VerticleLayout
 }
 </script>

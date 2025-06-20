@@ -13,7 +13,9 @@ class Tenant extends Model
 
     protected $fillable = [
         'name',
+        'db_driver',
         'db_host',
+        'db_port',
         'db_name',
         'db_user',
         'db_pass',
@@ -42,15 +44,33 @@ class Tenant extends Model
     }
     public function getConnectionConfig()
     {
-        return [
-            'driver' => 'pgsql', // o 'mysql'
+        $config = [
+            'driver'    => $this->db_driver,
             'host' => $this->db_host,
             'database' => $this->db_name,
             'username' => $this->db_user,
             'password' => $this->db_pass,
             'charset' => 'utf8',
-            'collation' => 'utf8_unicode_ci',
             'prefix' => '',
         ];
+        if ($this->db_driver === 'mysql') {
+            $config['collation'] = 'utf8_unicode_ci';
+            $config['port'] = $this->db_port ?? 3306;
+        }
+        if ($this->db_driver === 'pgsql') {
+            $config['schema'] = 'public';
+            $config['port'] = $this->db_port ?? 5432;
+        }
+        if ($this->db_driver === 'sqlsrv') {
+            $config['port'] = $this->db_port ?? 1433;
+        }
+
+        return $config;
+    }
+    public function registerAsDatabaseConnection($connectionName = null)
+    {
+        $connectionName = $connectionName ?? 'tenant_' . $this->id;
+        config(['database.connections.' . $connectionName => $this->getConnectionConfig()]);
+        return $connectionName;
     }
 }

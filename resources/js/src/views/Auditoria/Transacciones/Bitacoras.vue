@@ -3,12 +3,12 @@
     <BreadCrumb />
     <div class="erp-content-card">
       <b-row class="mb-3">
-        <b-col md="4" sm="12">
+        <b-col md="4" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Fecha:">
             <p class="form-control-plaintext mb-0">{{ fechaHoy }}</p>
           </b-form-group>
         </b-col>
-        <b-col md="4" sm="12">
+        <b-col md="4"cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Viaje:">
             <p class="form-control-plaintext mb-0"></p>
           </b-form-group>
@@ -16,7 +16,7 @@
       </b-row>
 
       <b-row class="mb-3">
-        <b-col md="3" sm="12">
+        <b-col md="3" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Tipo:">
             <select v-model="form.tipo" class="form-select" :class="{ 'is-invalid': errors.tipo }">
               <option value="">Seleccione el tipo</option>
@@ -26,7 +26,7 @@
             <div class="invalid-feedback" v-if="errors.tipo">Campo obligatorio</div>
           </b-form-group>
         </b-col>
-        <b-col md="3" sm="12">
+        <b-col md="3" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Vehiculo:">
             <select v-model="form.vehiculo" class="form-select" :class="{ 'is-invalid': errors.vehiculo }">
               <option value="">Seleccione tipo Vehiculo</option>
@@ -36,7 +36,7 @@
             <div class="invalid-feedback" v-if="errors.vehiculo">Campo obligatorio</div>
           </b-form-group>
         </b-col>
-        <b-col md="3" sm="12">
+        <b-col md="3" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Camion:">
             <input
               v-model="form.camion"
@@ -54,7 +54,7 @@
       </b-row>
 
       <b-row class="mb-3">
-        <b-col md="3" sm="12">
+        <b-col md="3" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Chofer:">
             <select v-model="form.chofer" class="form-select" :class="{ 'is-invalid': errors.chofer }">
               <option value="">Seleccione el Chofer</option>
@@ -64,7 +64,7 @@
             <div class="invalid-feedback" v-if="errors.chofer">Campo obligatorio</div>
           </b-form-group>
         </b-col>
-        <b-col md="3" sm="12">
+        <b-col md="3" cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="3" label="Ruta:">
             <select v-model="form.ruta" class="form-select" :class="{ 'is-invalid': errors.ruta }">
               <option value="">Seleccione la ruta</option>
@@ -74,7 +74,7 @@
             <div class="invalid-feedback" v-if="errors.ruta">Campo obligatorio</div>
           </b-form-group>
         </b-col>
-        <b-col md="6" sm="12">
+        <b-col md="6"cols="12">
           <b-form-group class="row fw-bold" label-cols-sm="2" label="Guía:">
             <div class="col-sm-10">
               <Multiselect
@@ -94,9 +94,9 @@
       </b-row>
 
       <b-row class="mb-3">
-        <b-col md="12">
+        <b-col cols="12">
           <b-form-group label="Observaciones:" label-cols-sm="2" class="row fw-bold">
-            <div class="col-sm-10">
+            <div cols="12">
               <textarea v-model="form.observaciones" class="form-control" rows="3" placeholder="Escribe observaciones..."></textarea>
             </div>
           </b-form-group>
@@ -104,9 +104,9 @@
       </b-row>
 
      
-      <b-row>
-        <b-col class="d-flex justify-content-end">
-          <b-button variant="success" class="w-25" @click="guardar">Guardar</b-button>
+       <b-row>
+        <b-col cols="12" class="d-flex justify-content-end">
+          <b-button variant="success" class="btn-guardar" @click="guardar">Guardar</b-button>
         </b-col>
       </b-row>
     </div>

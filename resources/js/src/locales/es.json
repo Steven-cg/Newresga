@@ -9,7 +9,8 @@
   "bitacoras": "Bitácoras",
   
    "auditoria": {
-      "bitacoras": "Crear Bitácoras"
+      "bitacoras": "Crear Bitácoras",
+      "vehiculo":"Mantenimiento Vehículo"
     },
   "sidebar": {
     "auditoria": "Auditoría",
