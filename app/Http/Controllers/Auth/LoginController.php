@@ -17,11 +17,13 @@ use Illuminate\Validation\ValidationException;
 class LoginController extends Controller
 {
 
-    public function logout()
+    public function logout(Request $request)
     {
         auth()->user()->tokens->each(function ($token) {
             $token->delete();
         });
+         $request->session()->invalidate();
+        $request->session()->regenerateToken();
 
         return response()->json(['message' => 'Logout successful']);
     }

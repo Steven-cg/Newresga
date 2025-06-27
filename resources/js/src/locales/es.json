@@ -8,9 +8,11 @@
   "reportes": "Reportes",
   "bitacoras": "Bitácoras",
   
+  
    "auditoria": {
       "bitacoras": "Crear Bitácoras",
-      "vehiculo":"Mantenimiento Vehículo"
+      "vehiculo":"Mantenimiento Vehículo",
+      "reporteBitacora": "Reportes Bitácora"
     },
   "sidebar": {
     "auditoria": "Auditoría",
@@ -185,7 +187,8 @@
   },
   "routes": {
     "auditoria": {
-      "bitacoras": "Crear Bitácoras"
+      "bitacoras": "Crear Bitácoras",
+      "reporteBitacora": "Reportes Bitácora"
     }
   }
 }

@@ -25,6 +25,9 @@ class Module extends Model
     {
         return $this->hasMany(FunctionalArea::class);
     }
-    
+    public function userModules()
+    {
+        return $this->belongsToMany(User::class, 'user_module', 'module_id', 'user_id');
+    }
    
 }

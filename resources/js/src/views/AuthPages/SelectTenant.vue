@@ -50,9 +50,14 @@ export default {
   },
   methods: {
    async confirmSelection() {
-      await this.$store.dispatch('auth/setActiveTenant', this.selected)
-      await this.$store.dispatch('auth/fetchMenuPermissions')
-      this.$router.push({ name: 'dashboard.home' });
+     
+     try {
+        await this.$store.dispatch('auth/setActiveTenant', this.selected)
+        await this.$store.dispatch('auth/fetchMenuPermissions')
+      } catch (e) {
+        console.error(e)
+      }
+      this.$router.push({ name: 'dashboard.home' })
     }
   }
 };

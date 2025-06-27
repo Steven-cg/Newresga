@@ -58,13 +58,13 @@ class Tenant extends Model
             $config['port'] = $this->db_port ?? 3306;
         }
         if ($this->db_driver === 'pgsql') {
-            $config['schema'] = 'public';
+            $config['schema'] = 'maestros,public,logistica,auditoria'; 
             $config['port'] = $this->db_port ?? 5432;
         }
         if ($this->db_driver === 'sqlsrv') {
             $config['port'] = $this->db_port ?? 1433;
         }
-
+        \Log::info('Tenant config:', $config);
         return $config;
     }
     public function registerAsDatabaseConnection($connectionName = null)

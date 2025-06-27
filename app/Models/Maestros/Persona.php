@@ -16,6 +16,6 @@ class Persona extends Model
 
     public function tipos()
     {
-        return $this->hasMany(\App\Models\Maestros\PersonaTipo::class, 'persona_id', 'id');
+         return $this->hasMany(PersonaTipo::class, 'persona_id');
     }
 }

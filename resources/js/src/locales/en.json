@@ -1,4 +1,19 @@
 {
+  "transacciones": "Transactions",
+  "dashboard": "Dashboard",
+  "configuracion": "Configuration",
+  "mantenimiento": "Maintenance",
+  "reportes": "Reports",
+  "bitacoras": "Blogs",
+ 
+  
+   "auditoria": {
+      "bitacoras": "Create Blogs",
+      "vehiculo":"Mantenimiento Vehículo",
+      "reporteBitacoras": "Logbook Reports"
+    },
+  
+  
   "sidebar": {
     "dashboard": "Dashboard",
     "dashboard1": "Dashboard 1",

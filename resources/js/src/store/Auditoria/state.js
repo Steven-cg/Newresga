@@ -1,0 +1,4 @@
+export default {
+   guiaSmartest: [],
+   bitacoras: []
+}
